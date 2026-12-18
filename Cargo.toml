@@ -1,0 +1,10 @@
+[package]
+name = "RustCraft"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ash = "0.38.0"
+glam = "0.34.3"
+image = "0.25.10"
+winit = "0.30.13"
